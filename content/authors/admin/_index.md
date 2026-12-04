@@ -23,12 +23,16 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: Undergraduate Research Assistant at the UPC
+role: Master Student in Biostatistics and Data Science
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
-  - name: Universitat Politéctica de Catalunya - UPC
-    url: https://aichair.upc.edu/en
+  - name: Karolinska Institutet - KI
+    url: https://ki.se/en
+  - name: KTH Royal Institute of Technology - KTH
+    url: https://www.kth.se/en
+  - name: Stockholm University - SU
+    url: https://www.su.se/english
 
 # Social network links
 # Need to use another icon? Simply download the SVG icon to your `assets/media/icons/` folder.
@@ -42,34 +46,34 @@ profiles:
     url: https://www.linkedin.com/in/arnau-g%C3%B3mez-catal%C3%A0-b45a3028a/
 
 interests:
+  - Survival Analysis
+  - Biostatistics
   - Synthetic Data Generation and Validation
-  - Statistics
   - Machine Learning and Applied AI
   - Research Communication
 
 education:
-  - area: Ph.D. Candidate in Statistics and Operations Research
-    institution: Universitat Politècnica de Catalunya (UPC)
+# - area: Ph.D. Candidate in Statistics and Operations Research
+#   institution: Universitat Politècnica de Catalunya (UPC)
+#   icon: ""
+#   date_start: 2024-05-01
+#   date_end: 2027-09-01
+#   summary: |
+#     Thesis on _Statistical Assessment of Synthetic Data Validation Process_. Supervised by Prof. Daniel Fernández Martínez and Prof. Jordi Cortés Martínez.
+  - area: Master's Programme in Biostatistics and Data Science
+    institution: Karolinska Institutet - KTH Royal Institute of Technology - Stockholm University (KI - KTH - SU)
     icon: ""
-    date_start: 2024-05-01
-    date_end: 2027-09-01
+    date_start: 2026-08-24
+    date_end: Present
     summary: |
-      Thesis on _Statistical Assessment of Synthetic Data Validation Process_. Supervised by Prof. Daniel Fernández Martínez and Prof. Jordi Cortés Martínez.
-  - area: Master in Statistics and Operations Research (MESIO)
-    institution: Universitat Politècnica de Catalunya - Universitat de Barcelona (UPC - UB)
-    icon: ""
-    date_start: 2022-09-01
-    date_end: 2024-02-01
-    summary: |
-      Thesis on _Machine Learning-based Segmentation applied to Wind Turbines Images: Loss exploration_. Supervised by Prof. Antonio Agudo and Raül Pérez-Gonzalo.
+      Interdisciplinary training in biostatistics, statistical modelling, and data science, with applications to biomedical research and health sciences.
   - area: Bachelor’s degree in Statistics
     institution: Universitat de Barcelona - Universitat Politècnica de Catalunya (UB-UPC)
     icon: ""
     date_start: 2018-09-01
     date_end: 2022-07-25
     summary: |
-      Thesis on _Creació d’interfície interactiva amb shiny per la modelització de sèries temporals: estudi mediambiental de la qualitat de l’aire_. Supervised by Prof. Josep Anton Sánchez Espigares.
-
+      Final thesis on Goodness-of-Fit Assessment in Censored Survival Data. Supervised by Prof. Guadalupe Gómez Melis and Dr. Klaus Langohr.
 work:
   - position: Board member of School of Mathematics and Statistics (FME)
     company_name: Universitat Politècnica de Catalunya (UPC)
