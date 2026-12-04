@@ -44,9 +44,9 @@ sections:
       text: |
         Master's student in Biostatistics and Data Science at Karolinska Institutet, KTH Royal Institute of Technology, and Stockholm University. My academic interests lie at the intersection of statistics, biomedical research, and data science, particularly in survival analysis, clinical trials, and statistical modelling.
 
-Previously, I worked as a research assistant at GRBIO (Biostatistics and Bioinformatics Research Group) at UPC-BarcelonaTech, contributing to methodological research and statistical software development. My work included extending the Go/Cens R package for goodness-of-fit assessment in censored survival data, developing Shiny applications, and supporting the group's research activities and scientific communication.
+        Previously, I worked as a research assistant at GRBIO (Biostatistics and Bioinformatics Research Group) at UPC-BarcelonaTech, contributing to methodological research and statistical software development. My work included extending the Go/Cens R package for goodness-of-fit assessment in censored survival data, developing Shiny applications, and supporting the group's research activities and scientific communication.
 
-I am particularly interested in applying advanced statistical methods and computational tools to biomedical data, and I am open to research collaborations and new opportunities.
+        I am particularly interested in applying advanced statistical methods and computational tools to biomedical data, and I am open to research collaborations and new opportunities.
   
     design:
       columns: '2'
