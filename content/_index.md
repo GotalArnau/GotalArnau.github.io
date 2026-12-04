@@ -42,14 +42,11 @@ sections:
       title: '📚 My Work'
       subtitle: ''
       text: |
-        Professionally, I serve as an Undergraduate Research Assistant within the GRBIO Biostatistics and Bioinformatics Research Group at the Department of Statistics and Operations Research (UPC-BarcelonaTech). 
-        In this role, I am actively involved in methodological research and software development. My key contributions include extending the functionality of the R package Go/Cens for survival analysis 
-        and developing the Shiny web application MSMPred for multistate predictive modeling, tools designed to enhance statistical practice in clinical research.
-        
-        Beyond programming, I engage in the full spectrum of research activities. This encompasses rigorous code review and debugging to ensure reproducibility, 
-        managing the group's digital communication via its website and newsletter, and coordinating biweekly research seminars that bridge the gap between clinicians, biostatisticians, and international researchers.
+        Master's student in Biostatistics and Data Science at Karolinska Institutet, KTH Royal Institute of Technology, and Stockholm University. My academic interests lie at the intersection of statistics, biomedical research, and data science, particularly in survival analysis, clinical trials, and statistical modelling.
 
-        I am open to collaborations and would be glad to connect.
+Previously, I worked as a research assistant at GRBIO (Biostatistics and Bioinformatics Research Group) at UPC-BarcelonaTech, contributing to methodological research and statistical software development. My work included extending the Go/Cens R package for goodness-of-fit assessment in censored survival data, developing Shiny applications, and supporting the group's research activities and scientific communication.
+
+I am particularly interested in applying advanced statistical methods and computational tools to biomedical data, and I am open to research collaborations and new opportunities.
   
     design:
       columns: '2'
@@ -121,7 +118,7 @@ sections:
       title: Contact
       text: |-
         📧 <a href="mailto:arnau.gomez17badalona@gmail.com">arnau.gomez17badalona@gmail.com</a><br>
-        📍 Carrer de Jordi Girona, 1-3, 08034 Barcelona, Spain
+        📍 Jyllandsgatan 142, 164 42 Kista, Sweden
     design:
       columns: '1'
   - block: cta-card

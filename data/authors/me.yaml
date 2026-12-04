@@ -1,5 +1,5 @@
 schema: hugoblox/author/v1
-slug: me
+slug: Arnau_G
 is_owner: true
 name:
   display: Arnau Gómez Català
@@ -62,9 +62,9 @@ education:
     start: 2026-08-24
     end: Present
     button:
-      text: Download dissertation
-      url: https://ki.se/en
-      icon: hero/arrow-down-tray
+      text: Master's Syllabus
+      url: https://education.ki.se/bachelors-masters-studies/programmes-and-courses/masters-programme-in-biostatistics-and-data-science#tab-programme-syllabus
+      icon: hero/arrow-top-right-on-square
     summary: |
       Interdisciplinary training in biostatistics, statistical modelling, and data science, with applications to biomedical research and health sciences.
   - degree: "Bachelor's degree in Statistics"
@@ -74,6 +74,11 @@ education:
     end: 2026-06-30
     summary: |
         Final thesis on Goodness-of-Fit Assessment in Censored Survival Data. Supervised by Prof. Guadalupe Gómez Melis and Dr. Klaus Langohr.
+    button:
+      text: Download Final Thesis Syllabus
+      url: https://education.ki.se/bachelors-masters-studies/programmes-and-courses/masters-programme-in-biostatistics-and-data-science#tab-programme-syllabus
+      icon: hero/arrow-down-tray
+
         
   - degree: "High-School at the Technological Track"
     institution: INS. La Llauna
@@ -120,10 +125,14 @@ skills:
 languages:
   - name: English
     level: 5
-    label: Native
-  - name: Spanish
-    level: 4
     label: Fluent
+  - name: Spanish
+    level: 5
+    label: Native
+  - name: Catalan
+    level: 5
+    label: Native
+
 
 awards:
   - title: Best Paper Award
