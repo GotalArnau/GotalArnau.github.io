@@ -69,7 +69,7 @@ education:
       Interdisciplinary training in biostatistics, statistical modelling, and data science, with applications to biomedical research and health sciences.
   - degree: "Bachelor's degree in Statistics"
     institution: UB - UPC
-    "University of Barcelona - Polytechnic University of Catalonia (UB - UPC)"
+    organisation: "University of Barcelona - Polytechnic University of Catalonia (UB - UPC)"
     start: 2022-09-01
     end: 2026-06-30
     summary: |
