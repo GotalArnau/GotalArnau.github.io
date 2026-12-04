@@ -36,9 +36,12 @@ links:
     url: https://www.linkedin.com/in/arnau-g%C3%B3mez-catal%C3%A0-b45a3028a/
 
 interests:
-  - Bioscience
+  - Survival Analysis
+  - Biostatistics
   - Biomedicine
-  - Reinforcement Learning
+  - Synthetic Data Generation and Validation
+  - Machine Learning and Applied AI
+  - Research Communication
   - AI Ethics
 
 education:
@@ -54,6 +57,7 @@ education:
     #  icon: hero/arrow-down-tray
   - degree: "Master's Program in Biostatistics and Data Science"
     url: "https://www.kth.se/en/studies/master/biostatistics-and-data-science/msc-biostatistics-and-data-science-1.1262644"
+    institution: Karolinska Institutet - KTH Royal Institute of Technology - Stockholm University (KI - KTH - SU)
     organisation: "KTH - KI - SU"
     start: 2026-08-24
     end: Present
