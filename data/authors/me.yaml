@@ -57,22 +57,30 @@ education:
     #  icon: hero/arrow-down-tray
   - degree: "Master's Program in Biostatistics and Data Science"
     url: "https://www.kth.se/en/studies/master/biostatistics-and-data-science/msc-biostatistics-and-data-science-1.1262644"
-    institution: Karolinska Institutet - KTH Royal Institute of Technology - Stockholm University (KI - KTH - SU)
-    organisation: "KTH - KI - SU"
+    institution: KI - KTH - SU
+    organisation: "Karolinska Institutet - KTH Royal Institute of Technology - Stockholm University (KI - KTH - SU)"
     start: 2026-08-24
     end: Present
+    button:
+      text: Download dissertation
+      url: https://ki.se/en
+      icon: hero/arrow-down-tray
+    summary: |
+      Interdisciplinary training in biostatistics, statistical modelling, and data science, with applications to biomedical research and health sciences.
   - degree: "Bachelor's degree in Statistics"
-    institution: "UB - UPC"
+    institution: UB - UPC
+    "University of Barcelona - Polytechnic University of Catalonia (UB - UPC)"
     start: 2022-09-01
     end: 2026-06-30
     summary: |
-        Ongoing final project on goodness-of-fit tests with right-censored data
+        Final thesis on Goodness-of-Fit Assessment in Censored Survival Data. Supervised by Prof. Guadalupe Gómez Melis and Dr. Klaus Langohr.
         
   - degree: "High-School at the Technological Track"
     institution: INS. La Llauna
     start: 2020-09-01
     end: 2022-06-25  
-    
+    summary: |
+        Completed the Technological Baccalaureate, with a focus on mathematics, physics, and technology.
 
 experience:
   - role: Research suporter assistant
